@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Nel Rohland — Software Engineer</title>
+    <meta name="description" content="Software engineer building delightful products. Portfolio and contact." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+
+  <body>
+    <header class="site-header" role="banner">
+      <div class="container header-inner">
+        <div class="brand">
+          <h1 class="brand-name">Nel Rohland</h1>
+          <p class="role">Software Engineer • Full‑Stack • Teacher</p>
+        </div>
+
+        <nav class="nav" aria-label="Primary navigation">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+          <a class="cta" href="#contact">Hire Me</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-heading">
+        <div class="container hero-inner">
+            <div class="hero-content">
+              <h2 id="hero-heading">Nel Rohland — Junior Developer</h2>
+              <p class="lead">Motivated and detail-oriented Junior Developer studying Software Engineering. I specialize in C#, Flutter, cloud fundamentals and building practical "FUN" solutions. Currently at Eduvos (Tygervalley Campus).</p>
+
+              <p class="hero-links">
+                <a class="button" href="#projects">View projects</a>
+                <a class="button ghost" href="https://github.com/NelRohland" target="_blank" rel="noopener">GitHub</a>
+                <a class="button ghost" href="cv2025.pdf" download aria-label="Download Nel Rohland CV 2025">Resume</a>
+              </p>
+            </div>
+
+          <aside class="hero-card" aria-hidden="false">
+           
+            <div class="card-art">
+              <img src="Headshot.jpg"  alt="Nel Rohland headshot" class="avatar" />
+            </div>
+
+            <div class="card-meta">
+              <strong>Nel Rohland</strong>
+              <span>Undergrad — BSc Information Technology (Software Engineering), Eduvos (Cape Town)</span>
+              <a class="small-link" href="mailto:nelrohland.nta@gmail.com">nelrohland.nta@gmail.com</a>
+            </div>
+
+            <div class="beans" aria-hidden="true">
+              <span class="bean b1"></span>
+              <span class="bean b2"></span>
+              <span class="bean b3"></span>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="about" class="section container" aria-labelledby="about-heading">
+          <h3 id="about-heading">Tech Skills</h3>
+   
+          <div class="skills-grid">
+            <div class="skill">Android Studio</div>
+            <div class="skill">Google Cloud Console</div>
+            <div class="skill">C# / SQL / .Net</div>
+            <div class="skill">Front End & Back End</div>
+            <div class="skill">Azure Fundamentals</div>
+            <div class="skill">Basic AWS Skills</div>
+            <div class="skill">OOP</div>
+            <div class="skill">Team Leadership</div>
+            <div class="skill">Problem Solving</div>
+            <div class="skill">Super Fun and Positive Attitude</div>
+          </div>
+      </section>
+
+      <section id="projects" class="section container" aria-labelledby="projects-heading">
+        <h3 id="projects-heading">Selected Projects</h3>
+        <div class="projects-grid">
+          <article class="project">
+            <h4>The Wise Ant — Azure Cloud Infrastructure & Website</h4>
+            <p>In progress — end-to-end Azure/cloud infrastructure, DNS management, website hosting and system integration for "The Wise Ant". This project combines cloud architecture, CI/CD, and web delivery (WordPress and static site components) to provide a resilient platform.</p>
+            <div class="project-links"><a class="button ghost" href="https://www.linkedin.com/in/nel-rohland-0a123b317/details/projects/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAFBNhbkB1woSq_yDLwzKzsg7nkJ0IqSA5xE">Details</a></div>
+          </article>
+
+          <article class="project">
+            <h4>Book Buddy</h4>
+            <p>In progress — Library management system built with Flutter and PocketBase covering inventory, user accounts, and lending.</p>
+          </article>
+        </div>
+
+        <div style="margin-top:18px">
+          <h4>GitHub stats</h4>
+          
+          <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=NelRohland&show_icons=true&theme=dark&bg_color=0b0a09" />
+        </div>
+      </section>
+
+      <section id="contact" class="section container contact" aria-labelledby="contact-heading">
+        <h3 id="contact-heading">Contact</h3>
+          <p>If you'd like to work together, reach out by phone or email. I'm based in Cape Town, South Africa.</p>
+
+          <div class="contact-grid" style="display:grid;gap:8px;max-width:520px">
+            <div><strong>Phone:</strong> <a href="tel:+27718999088">071 899 9088</a></div>
+            <div><strong>Email:</strong> <a href="mailto:nelrohland.nta@gmail.com">nelrohland.nta@gmail.com</a></div>
+            <div><strong>Location:</strong> Cape Town, South Africa</div>
+            <div><strong>Social:</strong> <a href="https://www.linkedin.com/in/nel-rohland-0a123b317/">LinkedIn</a> • <a href="https://www.instagram.com/nel_rohland/">Instagram</a></div>
+          </div>
+
+          <form class="contact-form" action="mailto:nelrohland.nta@gmail.com" method="get" enctype="text/plain">
+            <input name="name" placeholder="Your name" />
+            <input name="email" placeholder="Your email" />
+            <textarea name="message" placeholder="Tell me about the role / project"></textarea>
+            <button type="submit" class="button">Send</button>
+          </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <small>© <span id="year"></span> Nel Rohland — Built with ☕️</small>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
